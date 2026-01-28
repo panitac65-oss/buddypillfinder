@@ -1,0 +1,7 @@
+{
+  "name": "Buddy Pill Finder",
+  "description": "A high-stakes clinical support tool for rapid medication identification and dosage verification.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
